@@ -1,0 +1,118 @@
+/* Fuente y fondo */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: url('../img/fondo.jpg') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Contenedor principal */
+.auth-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Tarjeta de registro */
+.auth-card {
+  width: 380px;
+  padding: 40px 30px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  text-align: center;
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.auth-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+}
+
+/* Título */
+.auth-card h2 {
+  margin-bottom: 30px;
+  color: #4b2e2e;
+  font-size: 26px;
+  font-weight: 700;
+  border-bottom: 3px solid #6f4e37;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+/* Formulario */
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* Labels */
+.auth-card label {
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Inputs */
+.auth-card input {
+  padding: 14px 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  transition: all 0.3s;
+  font-size: 15px;
+}
+
+.auth-card input:focus {
+  border-color: #6f4e37;
+  box-shadow: 0 0 8px rgba(111,78,55,0.4);
+  outline: none;
+}
+
+/* Botón */
+.auth-card button {
+  background: linear-gradient(135deg, #4b2e2e, #6f4e37);
+  border: none;
+  padding: 14px;
+  color: white;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.auth-card button:hover {
+  background: linear-gradient(135deg, #3a1f1f, #5c3e30);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+/* Enlaces */
+.auth-card a {
+  color: #6f4e37;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.auth-card a:hover {
+  color: #4b2e2e;
+  text-decoration: underline;
+}
+
+/* Responsivo */
+@media (max-width: 400px) {
+  .auth-card {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/index.css" />
+  <script defer src="js/login.js"></script>
+  <script defer src="js/index.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- SIDEBAR -->
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <h2>Mi Empresa</h2>
+    </div>
+    <ul class="sidebar-menu">
+      <li><a href="usuarios.html"><i class="fa fa-users"></i><span>Usuarios</span></a></li>
+      <li><a href="clientes.html"><i class="fa fa-user-friends"></i><span>Clientes</span></a></li>
+      <li><a href="productos.html"><i class="fa fa-box-open"></i><span>Productos</span></a></li>
+      <li><a href="ingresos.html"><i class="fa fa-arrow-down"></i><span>Ingresos</span></a></li>
+      <li><a href="egresos.html"><i class="fa fa-arrow-up"></i><span>Egresos</span></a></li>
+    </ul>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="main-content">
+    <header class="topbar">
+      <h1>Panel Principal</h1>
+      <div class="user-info">
+        <img src="img/perfil.jpg" alt="Perfil" class="user-avatar" />
+        <span id="usuarioNombre">Andrés</span>
+        <button class="btn-logout" onclick="cerrarSesion()">Cerrar sesión</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="welcome">
+        <h2>Bienvenido, <span id="usuarioNombreMain">Andrés</span></h2>
+        <p>Usa el menú lateral para gestionar los módulos. Todos los datos se guardan en <code>localStorage</code>.</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

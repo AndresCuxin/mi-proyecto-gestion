@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Egresos</title>
+  <link rel="stylesheet" href="css/egresos.css" />
+  <script defer src="js/login.js"></script>
+  <script defer src="js/egresos.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="page-egresos">
+
+  <!-- SIDEBAR -->
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <h2>Mi Empresa</h2>
+    </div>
+    <ul class="sidebar-menu">
+      <li><a href="usuarios.html"><i class="fa fa-users"></i> Usuarios</a></li>
+      <li><a href="clientes.html"><i class="fa fa-user-friends"></i> Clientes</a></li>
+      <li><a href="productos.html"><i class="fa fa-box-open"></i> Productos</a></li>
+      <li><a href="ingresos.html"><i class="fa fa-arrow-down"></i> Ingresos</a></li>
+      <li><a href="egresos.html"><i class="fa fa-arrow-up"></i> Egresos</a></li>
+    </ul>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="main-content">
+    <header class="topbar">
+      <h1>Egresos</h1>
+      <div class="user-info">
+        <img src="img/perfil.jpg" alt="Perfil" class="user-avatar" />
+        <span id="usuarioNombre">Andrés</span>
+        <button class="btn-logout" onclick="cerrarSesion()"><i class="fa fa-sign-out-alt"></i> Cerrar sesión</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="actions">
+        <button id="btnAgregarEgreso" class="btn-primary"><i class="fa fa-plus"></i> Agregar egreso</button>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Descripción</th>
+              <th>Monto</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tablaEgresos"></tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2">Total Egresos</td>
+              <td id="totalEgresos">0</td>
+              <td></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <!-- MODAL -->
+  <div id="modalEgreso" class="modal">
+    <div class="modal-body">
+      <h3 id="modalTituloEgreso">Agregar egreso</h3>
+      <form id="formEgreso">
+        <input type="hidden" id="egresoId" />
+        <label>Fecha</label>
+        <input id="egresoFecha" type="date" required />
+        <label>Descripción</label>
+        <input id="egresoDescripcion" type="text" required />
+        <label>Monto</label>
+        <input id="egresoMonto" type="number" step="0.01" required />
+        <div class="modal-actions">
+          <button type="submit" class="btn-primary"><i class="fa fa-save"></i> Guardar</button>
+          <button type="button" class="btn-secondary" onclick="cerrarModalEgreso()"><i class="fa fa-times"></i> Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
